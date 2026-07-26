@@ -14,7 +14,6 @@ A responsive personal portfolio homepage built with HTML and CSS.
 
 - HTML5
 - CSS3 (Grid, Flexbox, Clip-path)
-- [Devicon](https://devicon.dev/) for tech stack icons
 - Google Fonts (Playfair Display, Roboto)
 
 ## Preview
